@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Contact – Dominic Shigoli</title>
+
+<script>
+function validateForm() {
+  const email = document.getElementById('email').value;
+  const msg = document.getElementById('message').value;
+
+  if (email === "" || msg === "") {
+    alert("Please fill out all fields.");
+    return false;
+  }
+  alert("Message submitted! (Simulation)");
+  return false;
+}
+</script>
+
+</head>
+<body>
+<header>
+  <a href="index.html">Home</a> |
+  <a href="childhood.html">Childhood</a> |
+  <a href="education.html">Education</a> |
+  <a href="skills.html">Skills</a> |
+  <a href="aspirations.html">Future</a>
+</header>
+
+<h1>Contact Me</h1>
+
+<p>You can reach me at:</p>
+<p>Email: <strong>dominicshigoli@gmail.com</strong></p>
+
+<h2>Send a Message</h2>
+<form onsubmit="return validateForm()">
+  <label>Email:</label><br/>
+  <input type="email" id="email" /><br/><br/>
+
+  <label>Message:</label><br/>
+  <textarea id="message"></textarea><br/><br/>
+
+  <button type="submit">Submit</button>
+</form>
+
+<footer>
+<p>© 2025 Dominic Shigoli</p>
+</footer>
+</body>
+</html>

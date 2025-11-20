@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dominic Shigoli — Journey</title>
+  <meta name="description" content="Personal site of Dominic Shigoli — stories, projects, skills and future plans." />
+  <style>
+    /* Basic reset & utilities */
+    :root{
+      --bg:#0f1724; --card:#0b1220; --accent:#7dd3fc; --muted:#9aa4b2; --glass: rgba(255,255,255,0.03);
+      --radius:14px; --maxw:1100px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; background:
+      radial-gradient(1000px 600px at 10% 10%, rgba(125,211,252,0.05), transparent 10%),
+      linear-gradient(180deg, var(--bg), #071021 60%);
+      color: #e6eef6; -webkit-font-smoothing:antialiased;
+      line-height:1.5; padding:32px;
+      display:flex; justify-content:center;
+    }
+    .wrap{max-width:var(--maxw); width:100%;}
+    header{
+      display:flex; justify-content:space-between; align-items:center;
+      gap:16px; margin-bottom:28px;
+    }
+    .brand{display:flex; align-items:center; gap:12px; text-decoration:none; color:inherit}
+    .logo{
+      width:56px; height:56px; border-radius:12px; background:linear-gradient(135deg,var(--accent),#60a5fa);
+      display:flex; align-items:center; justify-content:center; font-weight:700; color:#06202a;
+      box-shadow: 0 6px 18px rgba(8,20,35,0.6);
+    }
+    nav a{color:var(--muted); text-decoration:none; margin-left:18px; font-weight:600; font-size:14px}
+    nav a:hover{color:var(--accent)}
+    main{
+      display:grid; grid-template-columns: 1fr 380px; gap:28px; align-items:start;
+    }
+    .hero{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+      padding:28px; border-radius:var(--radius); box-shadow: 0 8px 30px rgba(2,6,23,0.7);
+    }
+    h1{margin:0 0 12px; font-size:28px}
+    .subtitle{color:var(--muted); margin:0 0 18px}
+    .bio{margin:0 0 20px; color:#dcebf8}
+    .cta{display:flex; gap:10px; flex-wrap:wrap}
+    .btn{
+      padding:10px 14px; border-radius:10px; border:0; cursor:pointer; font-weight:700;
+      background:linear-gradient(90deg,var(--accent),#60a5fa); color:#01202a;
+      box-shadow: 0 6px 18px rgba(124,58,237,0.08);
+    }
+    .link-ghost{
+      background:transparent; border:1px solid rgba(255,255,255,0.06); color:var(--muted); padding:9px 12px; border-radius:10px;
+    }
+    .card{
+      background:var(--card); padding:18px; border-radius:14px; box-shadow: 0 6px 20px rgba(2,6,23,0.6);
+    }
+    .profile{
+      display:flex; gap:12px; align-items:center;
+    }
+    .avatar{
+      width:72px; height:72px; border-radius:12px; background:linear-gradient(135deg,#fff4, #fff2); display:flex; align-items:center; justify-content:center; color:#06202a; font-weight:800;
+    }
+    .meta small{color:var(--muted); display:block}
+    .skills{display:flex; gap:8px; flex-wrap:wrap; margin-top:12px}
+    .chip{background:var(--glass); padding:6px 8px; border-radius:8px; color:var(--muted); font-weight:600; font-size:13px}
+
+    /* responsive */
+    @media (max-width:900px){
+      main{grid-template-columns:1fr; }
+      header{flex-direction:column; align-items:flex-start; gap:12px}
+      .avatar{width:56px;height:56px}
+    }
+
+    /* accessible focus */
+    a:focus, button:focus{outline:3px solid rgba(125,211,252,0.18); outline-offset:3px}
+    .typing{color:var(--accent); font-weight:800}
+    footer{color:var(--muted); margin-top:18px; font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="wrap" role="main">
+    <header>
+      <a class="brand" href="index.html" aria-label="Home — Dominic Shigoli">
+        <div class="logo" aria-hidden="true">DS</div>
+        <div>
+          <div style="font-weight:800">Dominic Shigoli</div>
+          <div style="font-size:12px; color:var(--muted)">Student · Developer · Designer</div>
+        </div>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="childhood.html">Childhood</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="aspirations.html">Future</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero card" aria-labelledby="hero-title">
+        <h1 id="hero-title">Hi — I’m Dominic. I build things that solve problems.</h1>
+        <p class="subtitle">University student studying computer science. Curious about web development, UX, and story-driven projects.</p>
+
+        <p class="bio">
+          <span id="intro">I love building interactive websites, small tools, and visual stories. </span>
+          <span class="typing" id="type"></span>
+        </p>
+
+        <div class="cta" role="region" aria-label="Quick actions">
+          <button class="btn" id="view-projects">View Projects</button>
+          <a class="link-ghost" href="contact.html">Contact Me</a>
+        </div>
+
+        <div style="margin-top:18px; color:var(--muted); font-size:14px">
+          Quick highlights:
+          <ul style="margin:8px 0 0 18px; padding:0;">
+            <li>Coursework: Data Structures, Web Development, HCI</li>
+            <li>Projects: Portfolio website, task-tracker app, mini-game</li>
+            <li>Interests: UI design, accessibility, creative coding</li>
+          </ul>
+        </div>
+
+        <footer>
+          <div>Want the source? See the <a href="#" style="color:var(--accent)">GitHub repo</a> (replace with your repo URL).</div>
+        </footer>
+      </section>
+
+      <aside class="card" aria-labelledby="profile">
+        <div class="profile" id="profile">
+          <div class="avatar" aria-hidden="true">DS</div>
+          <div class="meta">
+            <div style="font-weight:800">Dominic Shigoli</div>
+            <small>Computer Science · University</small>
+            <div class="skills" aria-hidden="false">
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">React</span>
+              <span class="chip">Git</span>
+            </div>
+          </div>
+        </div>
+
+        <hr style="border:none; height:1px; background:rgba(255,255,255,0.02); margin:14px 0">
+
+       <div>
+  <strong>Contact</strong>
+  <div style="color:var(--muted); margin-top:6px; font-size:14px">
+    Email: <a href="mailto:dominicshigoli@gmail.com" style="color:var(--accent)">dominicshigoli@gmail.com</a><br>
+    LinkedIn: <a href="#" style="color:var(--accent)">your-profile</a>
+  </div>
+</div>
+
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    // Small interactive bits:
+    // 1) Typing loop for small flavor text
+    (function typing(){
+      const el = document.getElementById('type');
+      const words = ['Designer.', 'Developer.', 'Lifelong learner.', 'Storyteller.'];
+      let i = 0, idx = 0, forward = true;
+      function tick(){
+        const word = words[i];
+        el.textContent = word.slice(0, idx);
+        if(forward){
+          idx++;
+          if(idx > word.length){ forward = false; setTimeout(tick,800); return; }
+        } else {
+          idx--;
+          if(idx < 0){ forward = true; i = (i+1)%words.length; idx = 0; }
+        }
+        setTimeout(tick, 80);
+      }
+      tick();
+    })();
+
+    // 2) Smooth scroll "View Projects" (go to skills for demo)
+    document.getElementById('view-projects').addEventListener('click', function(){
+      // If there's a projects page, go there. We'll simulate scrolling to skills.html
+      window.location.href = 'skills.html';
+    });
+
+    // 3) Basic keyboard accessible focus indicator is provided via CSS
+  </script>
+</body>
+</html>
